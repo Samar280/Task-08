@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>آلة حاسبة تفاعلية</title>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+
+<body>
+
+    <main>
+        <div class="calculator" id="calculator">
+            <div class="calc-title">آلة حاسبة </div>
+
+            <div class="display" aria-live="polite">
+                <div class="expression" id="expression"></div>
+                <div class="result" id="result">0</div>
+            </div>
+
+            <div class="keys">
+                <button class="key danger" data-action="clear">C</button>
+                <button class="key danger" data-action="backspace" aria-label="حذف">⌫</button>
+                <button class="key op" data-action="percent">%</button>
+                <button class="key op" data-action="operator" data-value="/">÷</button>
+
+                <button class="key" data-action="digit" data-value="7">7</button>
+                <button class="key" data-action="digit" data-value="8">8</button>
+                <button class="key" data-action="digit" data-value="9">9</button>
+                <button class="key op" data-action="operator" data-value="*">×</button>
+
+                <button class="key" data-action="digit" data-value="4">4</button>
+                <button class="key" data-action="digit" data-value="5">5</button>
+                <button class="key" data-action="digit" data-value="6">6</button>
+                <button class="key op" data-action="operator" data-value="-">−</button>
+
+                <button class="key" data-action="digit" data-value="1">1</button>
+                <button class="key" data-action="digit" data-value="2">2</button>
+                <button class="key" data-action="digit" data-value="3">3</button>
+                <button class="key op" data-action="operator" data-value="+">+</button>
+
+                <button class="key zero" data-action="digit" data-value="0">0</button>
+                <button class="key" data-action="dot">.</button>
+                <button class="key" style="visibility:hidden" tabindex="-1" aria-hidden="true"></button>
+
+                <button class="key equals" data-action="equals">=</button>
+            </div>
+        </div>
+
+        <section class="shortcuts">
+            <h2>اختصارات لوحة المفاتيح</h2>
+            <p>
+                استخدم <kbd>0-9</kbd> لإدخال الأرقام، و <kbd>+ - * /</kbd> للعمليات الحسابية،
+                و <kbd>Enter</kbd> أو <kbd>=</kbd> لحساب النتيجة، و <kbd>Escape</kbd> للمسح،
+                و <kbd>Backspace</kbd> لحذف آخر رقم.
+            </p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
